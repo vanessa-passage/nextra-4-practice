@@ -10,4 +10,12 @@ export default {
   //   type: 'page',
   //   title: 'Blog'
   // }
+  about: {
+    type: 'page',
+    title: 'About'
+  },
+  contact: {
+    type: 'page',
+    title: 'Contact'
+  }
 }
